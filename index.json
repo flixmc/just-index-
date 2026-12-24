@@ -2,7 +2,7 @@
   {
     "id": "test_pack",
     "name": "Test Pack",
-    "description": "Тестовый текстурпак.",
+    "description": "test.",
     "version": "1.0.0",
     "author": "flxmc",
     "file": "test.zip",
@@ -13,7 +13,7 @@
   {
     "id": "test_mod",
     "name": "Test Mod",
-    "description": "Тестовый мод.",
+    "description": "test.",
     "version": "1.0.0",
     "author": "flxmc",
     "file": "test.jar",
