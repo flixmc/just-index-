@@ -1,0 +1,24 @@
+[
+  {
+    "id": "test_pack",
+    "name": "Test Pack",
+    "description": "Тестовый текстурпак.",
+    "version": "1.0.0",
+    "author": "flxmc",
+    "file": "test.zip",
+    "icon": "pack.png",
+    "type": "texturepack",
+    "platforms": ["pc", "switch"]
+  },
+  {
+    "id": "test_mod",
+    "name": "Test Mod",
+    "description": "Тестовый мод.",
+    "version": "1.0.0",
+    "author": "flxmc",
+    "file": "test.jar",
+    "icon": "icon.png",
+    "type": "mod",
+    "platforms": ["pc"]
+  }
+]
