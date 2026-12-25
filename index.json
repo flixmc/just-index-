@@ -22,3 +22,11 @@
     "platforms": ["pc"]
   }
 ]
+{
+  "id": "blue_hearts_gui",
+  "name": "Blue Hearts GUI",
+  "version": "1.0.0",
+  "format": 1,
+  "layers": ["gui"],
+  "compat": ["pc", "switch"]
+}
