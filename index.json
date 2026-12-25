@@ -27,7 +27,7 @@
     "description": "GUI pack with blue hearts.",
     "version": "1.0.0",
     "author": "flxmc",
-    "file": "Blue Hearts.zip",
+    "file": "blue_hearts.zip",
     "icon": "pack.png",
     "type": "texturepack",
     "platforms": ["pc", "switch"]
