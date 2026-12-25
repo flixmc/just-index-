@@ -20,13 +20,16 @@
     "icon": "icon.png",
     "type": "mod",
     "platforms": ["pc"]
+  },
+  {
+    "id": "blue_hearts_gui",
+    "name": "Blue Hearts GUI",
+    "description": "GUI pack with blue hearts.",
+    "version": "1.0.0",
+    "author": "flxmc",
+    "file": "Blue Hearts.zip",
+    "icon": "pack.png",
+    "type": "texturepack",
+    "platforms": ["pc", "switch"]
   }
 ]
-{
-  "id": "blue_hearts_gui",
-  "name": "Blue Hearts GUI",
-  "version": "1.0.0",
-  "format": 1,
-  "layers": ["gui"],
-  "compat": ["pc", "switch"]
-}
