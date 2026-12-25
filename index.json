@@ -28,7 +28,7 @@
     "version": "1.0.0",
     "author": "flxmc",
     "file": "blue_hearts.zip",
-    "icon": "pack.png",
+    "icon": "blue_hearts.png",
     "type": "texturepack",
     "platforms": ["pc", "switch"]
   }
